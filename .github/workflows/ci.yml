@@ -8,7 +8,7 @@ deploy:
     group: deploy-devops-vm
     cancel-in-progress: false
   env:
-    VM_HOST: 192.168.56.101  # замените своим адресом Host-only
+    VM_HOST: 192.168.56.101 s
   steps:
     - name: Checkout
       uses: actions/checkout@v7
