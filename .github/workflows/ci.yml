@@ -17,5 +17,5 @@ deploy:
     - name: Deploy with Ansible
       working-directory: ansible
       run: ...
-    - name: Check through Nginx
+    - name: Check through Nginx #
       run: ...
